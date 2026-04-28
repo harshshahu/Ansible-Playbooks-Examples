@@ -17,6 +17,8 @@ Fundamental operations, ideal for beginners.
   tasks:
     - ansible.builtin.ping:
 ```
+to run type:
+ansible-playbook -i inventory/hosts playbooks/ping.yml --> enter
 
 ---
 
